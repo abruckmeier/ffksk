@@ -16,7 +16,7 @@
 			<small>Kommentar erstellen</small>
 		</button>
 		&nbsp;&nbsp;
-		<a onclick="javascript:history.go(-1);">zur&#252;ck</a>
+		<a href="{% url 'produkt_kommentare_page' %}">zur&#252;ck zu den Produktkommentaren</a>
 	</div>
 
 
@@ -35,7 +35,7 @@
 				<small>Kommentar verwerfen</small>
 			</button>
 			&nbsp;&nbsp;
-			<a class="smallText" onclick="javascript:history.go(-1);">Abbrechen & zur&#252;ck</a>
+			<a class="smallText" href="{% url 'produkt_kommentare_page' %}">Abbrechen und zur&#252;ck zu den Produktkommentaren</a>
 		</form>
 	</div>
 
@@ -60,7 +60,7 @@
 
 
 	<hr>
-	<a class="bigLink" onclick="javascript:history.go(-1);">zur&#252;ck</a>
+	<a class="bigLink" href="{% url 'produkt_kommentare_page' %}">zur&#252;ck zu den Produktkommentaren</a>
 	
 
 
